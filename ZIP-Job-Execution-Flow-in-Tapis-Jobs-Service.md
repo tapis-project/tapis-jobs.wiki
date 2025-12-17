@@ -8,7 +8,7 @@ This document describes how ZIP runtime jobs are executed in the Tapis Jobs serv
 The ZIP job execution involves several key components working together:
 
 ### 1. **Job Staging Phase** (ZipStager)
-**Location**: [tapis-jobs/tapis-jobslib/src/main/java/edu/utexas/tacc/tapis/jobs/stagers/zip/ZipStager.java](tapis-jobs/tapis-jobslib/src/main/java/edu/utexas/tacc/tapis/jobs/stagers/zip/ZipStager.java)
+**Location**: [tapis-jobs/tapis-jobslib/src/main/java/edu/utexas/tacc/tapis/jobs/stagers/zip/ZipStager.java](https://github.com/tapis-project/tapis-jobs/blob/local/tapis-jobslib/src/main/java/edu/utexas/tacc/tapis/jobs/stagers/zip/ZipStager.java)
 
 **What it does**:
 - Unpacks the ZIP/TAR archive to the execution directory
@@ -30,7 +30,7 @@ The ZIP job execution involves several key components working together:
 - `generateEnvVarFileContent()` - Delegates to ZipRunCmd to generate environment variable file
 
 ### 2. **Command Generation Phase** (ZipRunCmd)
-**Location**: [tapis-jobs/tapis-jobslib/src/main/java/edu/utexas/tacc/tapis/jobs/stagers/zip/ZipRunCmd.java](tapis-jobs/tapis-jobslib/src/main/java/edu/utexas/tacc/tapis/jobs/stagers/zip/ZipRunCmd.java)
+**Location**: [tapis-jobs/tapis-jobslib/src/main/java/edu/utexas/tacc/tapis/jobs/stagers/zip/ZipRunCmd.java](https://github.com/tapis-project/tapis-jobs/blob/local/tapis-jobslib/src/main/java/edu/utexas/tacc/tapis/jobs/stagers/zip/ZipRunCmd.java)
 
 **What it does**:
 - Generates the bash command that will be executed by the wrapper script
@@ -57,7 +57,7 @@ The ZIP job execution involves several key components working together:
 - `generateEnvVarFileContent()` - Calls `JobUtils.generateEnvVarFileContentForZip()` to format environment variables
 
 ### 3. **Environment Variable Generation** (JobUtils)
-**Location**: [tapis-jobs/tapis-jobslib/src/main/java/edu/utexas/tacc/tapis/jobs/utils/JobUtils.java](tapis-jobs/tapis-jobslib/src/main/java/edu/utexas/tacc/tapis/jobs/utils/JobUtils.java) (lines 302-327)
+**Location**: [tapis-jobs/tapis-jobslib/src/main/java/edu/utexas/tacc/tapis/jobs/utils/JobUtils.java](https://github.com/tapis-project/tapis-jobs/blob/local/tapis-jobslib/src/main/java/edu/utexas/tacc/tapis/jobs/utils/JobUtils.java) (lines 302-327)
 
 **What it does**:
 Generates the content of the `tapisjob.env` file
@@ -93,7 +93,7 @@ export TAPIS_CUSTOM_VAR="custom_value"
 ```
 
 ### 4. **Job Submission Phase** (ZipLauncher)
-**Location**: [tapis-jobs/tapis-jobslib/src/main/java/edu/utexas/tacc/tapis/jobs/launchers/ZipLauncher.java](tapis-jobs/tapis-jobslib/src/main/java/edu/utexas/tacc/tapis/jobs/launchers/ZipLauncher.java)
+**Location**: [tapis-jobs/tapis-jobslib/src/main/java/edu/utexas/tacc/tapis/jobs/launchers/ZipLauncher.java](https://github.com/tapis-project/tapis-jobs/blob/local/tapis-jobslib/src/main/java/edu/utexas/tacc/tapis/jobs/launchers/ZipLauncher.java)
 
 **What it does**:
 - Executes the wrapper script on the remote execution system
